@@ -31,7 +31,7 @@ export const DashboardSubscriptions = () => {
                   isDash
                   key={e.id}
                   item={e.card}
-                  qrcode={<QRCodeViewer item={e.card_data} />}
+                  qrcode={<QRCodeViewer id={e?.id} />}
                 />
               ))}
             </DashboardFrame.Content>
