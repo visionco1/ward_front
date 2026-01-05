@@ -39,7 +39,7 @@ export const QRCodeViewer = ({ item }: QRCodeViewerProps) => {
       closeOnClickOut
       button={({ isOpen, setIsOpen }) => (
         <div className="relative flex flex-col items-center justify-center group">
-          <QRCode value={JSON.stringify(item)} size={70} level="L" />
+          <QRCode value={JSON.stringify(item?.user_id)} size={70} level="L" />
           <button
             className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-gray-700 bg-white p-1 rounded opacity-0 group-hover:opacity-100 duration-200"
             onClick={() => setIsOpen(!isOpen)}
@@ -53,7 +53,7 @@ export const QRCodeViewer = ({ item }: QRCodeViewerProps) => {
         <QRCode
           level="L"
           size={350}
-          value={JSON.stringify(item)}
+          value={JSON.stringify(item?.user_id)}
           style={{ maxWidth: "90vw", maxHeight: "90vw", aspectRatio: "1/1" }}
         />
       )}
