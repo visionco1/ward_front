@@ -5,6 +5,7 @@ type TSubscribe = {
   card: TCard;
   card_data: {
     card_name: string;
+    user_card_id: number | string;
     card_img: string;
     phone: string | null;
     tel: string | null;
